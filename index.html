@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tejasri | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  </head>
+  <body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <a href="#home" class="logo">
+        Jangam <span>Tejasri</span>
+      </a>
+      <i class="bx bx-menu" id="menu-icon"></i>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="gradient-btn"><a href="#contact">Contact Me</a></button>
+    </header>
+
+
+    <!-- ===== HOME ===== -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <h1>Hi, I’m <span>Tejasri,</span></h1>
+        <h3><span>A Computer Science Student</span></h3>
+        <p>Motivated and detail-oriented Computer Science student passionate about creating innovative web applications and solving complex problems. Skilled in front-end development, problem solving with DSA, and committed to continuous learning.</p>
+
+        <div class="social-icons">
+          <a href="https://github.com/Tejasri172004" target="_blank">
+            <i class="bx bxl-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/jangam-tejasri-606b7b260" target="_blank">
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+          <a href="https://leetcode.com/u/tejari_17/" target="_blank">
+            <i class="fa-solid fa-code"></i>
+          </a>
+        </div>
+
+        <div class="btn-group">
+          <a href="#projects" class="btn">My Work</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </div>
+
+      <div class="home-img">
+        <img src="image1.jpg" alt="Tejasri">
+      </div>
+    </section>
+
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="image1.jpg" alt="Tejasri">
+      </div>
+
+      <div class="about-content">
+        <h2>About <span>Me</span></h2>
+        <p>I am a Computer Science student at Jain University, Bengaluru (CGPA: 8.9). I love solving coding challenges and building responsive web applications. With skills in Java, JavaScript, Node.js, Express.js, MongoDB, and MySQL, I aim to create impactful projects and contribute to real-world solutions.</p>
+        <a href="#skills" class="btn">View Skills</a>
+      </div>
+    </section>
+
+
+    <!-- ===== SKILLS ===== -->
+    <section class="services" id="skills">
+      <h2 class="heading">Skills</h2>
+      <div class="services-container">
+        <div class="services-box">
+          <div class="services-info">
+            <i class="bx bx-code-alt"></i>
+            <h4>Programming Languages</h4>
+            <p>Core Java, JavaScript</p>
+          </div>
+        </div>
+
+        <div class="services-box">
+          <div class="services-info">
+            <i class="fa-solid fa-database"></i>
+            <h4>Databases</h4>
+            <p>MySQL, MongoDB</p>
+          </div>
+        </div>
+
+        <div class="services-box">
+          <div class="services-info">
+            <i class="bx bx-code-curly"></i>
+            <h4>Web Development</h4>
+            <p>Frontend: HTML, CSS<br>Backend: Node.js, Express.js<br>Tools: Git, GitHub, VS Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+      <h2 class="heading">Projects</h2>
+      <div class="projects-box">
+
+        <div class="project-card">
+          <img src="amazonclone.jpg">
+          <h3>Amazon Clone</h3>
+          <p>Responsive Amazon UI clone with homepage, product listing, and navigation. Designed using HTML & CSS.</p>
+          <div class="btn"><a href="https://github.com/Tejasri172004/AmazonClone" target="_blank">Review Project</a></div>
+        </div>
+
+        <div class="project-card">
+          <img src="imovies.jpg">
+          <h3>IMOVIES – Animated Landing Page</h3>
+          <p>Animated landing page with hover effects, carousels, and smooth transitions. Includes a JS-powered search bar.</p>
+          <div class="btn"><a href="https://github.com/Tejasri172004/IMOVIES" target="_blank">Review Project</a></div>
+        </div>
+
+        <div class="project-card">
+          <img src="sportscar.jpg">
+          <h3>Sports Car Website</h3>
+          <p>Visually striking landing page with neon effects and scroll animations. Built using HTML, CSS, JavaScript.</p>
+          <div class="btn"><a href="https://github.com/Tejasri172004/Sports-Car" target="_blank">Review Project</a></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+      <form action="#">
+        <div class="input-group">
+          <div class="input-box">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+          </div>
+
+          <div class="input-box">
+            <input type="number" placeholder="Contact Number">
+            <input type="text" placeholder="Subject">
+          </div>
+        </div>
+
+        <div class="input-group-2">
+          <textarea placeholder="Your Message" cols="30" rows="10"></textarea>
+          <input type="submit" value="Send Message" class="btn">
+        </div>
+      </form>
+    </section>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="social-icons">
+        <a href="https://github.com/Tejasri172004" target="_blank"><i class="bx bxl-github"></i></a>
+        <a href="https://www.linkedin.com/in/jangam-tejasri-606b7b260" target="_blank"><i class="bx bxl-linkedin-square"></i></a>
+        <a href="https://leetcode.com/u/tejari_17/" target="_blank"><i class="fa-solid fa-code"></i></a>
+      </div>
+
+      <ul class="list">
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="copyright">© Jangam Tejasri | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
